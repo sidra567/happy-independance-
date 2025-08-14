@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇵🇰 Pakistan Independence Day - 14 August</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@700&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pak-green: #01411C;
+            --pak-white: #FFFFFF;
+            --gold: #FFD700;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Josefin Sans', sans-serif;
+            color: #333;
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+            background: url('https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg') center/cover no-repeat fixed;
+            cursor: pointer;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.7);
+            z-index: -1;
+        }
+
+        /* Header with Flag */
+        header {
+            text-align: center;
+            padding: 2rem 0;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: var(--pak-green);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            margin: 1rem 0;
+        }
+
+        .urdu-title {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            font-size: 2.5rem;
+            color: var(--pak-green);
+            margin-bottom: 2rem;
+        }
+
+        .flag-container {
+            width: 320px;
+            height: 200px;
+            margin: 1.5rem auto;
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.5s;
+            border: 3px solid var(--pak-green);
+            z-index: 10;
+        }
+
+        .flag-container:hover {
+            transform: scale(1.05);
+        }
+
+        .pak-flag-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Fireworks */
+        .firework {
+            position: fixed;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Button Style */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--pak-green);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 1rem;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 10;
+        }
+
+        .btn:hover {
+            background: var(--gold);
+            color: var(--pak-green);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--pak-green);
+            color: white;
+            margin-top: 2rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .social-icons a {
+            color: white;
+            margin: 0 1rem;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: var(--gold);
+            transform: scale(1.2);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .urdu-title { font-size: 2rem; }
+            .flag-container { width: 250px; height: 150px; }
+            body { background-attachment: scroll; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Flag -->
+    <header>
+        <h1>HAPPY INDEPENDENCE DAY</h1>
+        <div class="urdu-title">یوم آزادی مبارک</div>
+        
+        <div class="flag-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg" alt="Pakistan Flag" class="pak-flag-img">
+        </div>
+        
+        <p>Celebrating 77 years of freedom, unity, and faith. Pakistan Zindabad!</p>
+        <button class="btn" id="celebrate-btn"><i class="fas fa-fire"></i> Celebrate Independence</button>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h2>🇵🇰 جشن آزادی مبارک ہو</h2>
+        <p>On this 14th August, we honor the sacrifices of our heroes and celebrate the spirit of Pakistan.</p>
+        <p>Let's keep our flag high and our faith stronger!</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>Created with ❤️ for Pakistan | © 2023 Pakistan Zindabad</p>
+    </footer>
+
+    <!-- Hidden Audio Player -->
+    <!-- <audio id="national-anthem" src="https://www.example.com/path-to-qoumi-tarana.mp3"></audio> -->
+   <audio id="national-anthem" src="Haroon - Dil Se Maine Dekha Pakistan (OfficialMusicVideo) HD.mp3"></audio>
+
+
+    <!-- JavaScript -->
+    <script>
+        // Green color variations
+        const greenShades = ['#01411C', '#016B2D', '#019540', '#00C853'];
+        
+        // Create realistic nested circle fireworks
+        function createFirework(x, y) {
+            const layers = 5; // Number of concentric circles
+            const particlesPerLayer = 24; // Particles per circle
+            const maxSize = 200; // Maximum size of explosion
+            
+            for (let l = 0; l < layers; l++) {
+                const delay = l * 100; // Staggered animation
+                const size = (l + 1) * (maxSize / layers); // Increasing size
+                
+                setTimeout(() => {
+                    for (let i = 0; i < particlesPerLayer; i++) {
+                        const particle = document.createElement('div');
+                        particle.className = 'firework';
+                        
+                        // Position
+                        const angle = (i * 360 / particlesPerLayer) * Math.PI / 180;
+                        const distance = size / 2;
+                        
+                        // Green color with variation
+                        const color = greenShades[l % greenShades.length];
+                        
+                        // Particle style
+                        particle.style.width = '6px';
+                        particle.style.height = '6px';
+                        particle.style.backgroundColor = color;
+                        particle.style.boxShadow = `0 0 8px 2px ${color}`;
+                        particle.style.left = `${x}px`;
+                        particle.style.top = `${y}px`;
+                        
+                        // Animate outwards
+                        particle.style.transition = `all ${0.5 + l*0.1}s ease-out`;
+                        
+                        document.body.appendChild(particle);
+                        
+                        // Trigger animation
+                        setTimeout(() => {
+                            particle.style.transform = `translate(${Math.cos(angle) * distance - 3}px, ${Math.sin(angle) * distance - 3}px)`;
+                            particle.style.opacity = '0';
+                        }, 10);
+                        
+                        // Remove after animation
+                        setTimeout(() => {
+                            particle.remove();
+                        }, 600 + l*100);
+                    }
+                }, delay);
+            }
+        }
+
+        // Click handler for fireworks
+        document.addEventListener('click', function(e) {
+            createFirework(e.clientX, e.clientY);
+        });
+
+        // Celebrate Button (Plays national anthem + fireworks)
+        document.getElementById('celebrate-btn').addEventListener('click', function(e) {
+            e.stopPropagation();
+            const anthem = document.getElementById('national-anthem');
+            anthem.play();
+            
+            // Create multiple fireworks around the button
+            const btnRect = this.getBoundingClientRect();
+            const centerX = btnRect.left + btnRect.width/2;
+            const centerY = btnRect.top + btnRect.height/2;
+            
+            for (let i = 0; i < 8; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const distance = 50 + Math.random() * 50;
+                const x = centerX + Math.cos(angle) * distance;
+                const y = centerY + Math.sin(angle) * distance;
+                
+                setTimeout(() => {
+                    createFirework(x, y);
+                }, i * 200);
+            }
+        });
+    </script>
+</body>
+</html>
